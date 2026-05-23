@@ -1,0 +1,23 @@
+{
+  "model_name": "Random Forest",
+  "trained_at": "2026-05-23T15:24:08.046736",
+  "features": [
+    "idade",
+    "proc_alto_risco",
+    "proc_medio_risco",
+    "procedimento",
+    "faixa_etaria"
+  ],
+  "classes": {
+    "0": "BAIXO",
+    "1": "MÉDIO",
+    "2": "ALTO"
+  },
+  "metrics": {
+    "accuracy": 0.9793,
+    "precision": 0.9693601586499296,
+    "recall": 0.9635939342130317,
+    "f1": 0.9661414854313458,
+    "auc": 0.9954313851416986
+  }
+}

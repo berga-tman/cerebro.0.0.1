@@ -1,0 +1,33 @@
+# ============================================================
+# requirements.txt – Pipeline de Risco de Saúde
+# Python 3.10+
+# ============================================================
+
+# Core científico
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Gradient Boosting (instale pelo menos um)
+xgboost>=1.7.0
+lightgbm>=4.0.0
+
+# Desbalanceamento de classes
+imbalanced-learn>=0.11.0
+
+# Explainabilidade
+shap>=0.43.0
+
+# Visualização
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Persistência de modelo
+joblib>=1.3.0
+
+# Notebooks (opcional – para rodar no Colab / Jupyter)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
