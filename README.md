@@ -1,4 +1,4 @@
-# Cerebro 0.0.1
+# health_risk_pipeline
 
 Sistema experimental de *Machine Learning* desenvolvido para identificar possíveis doenças crônicas através da análise de exames clínicos simulados.
 
